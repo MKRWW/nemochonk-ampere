@@ -1,4 +1,11 @@
 fork/
 logs/
+stats/
+*.jsonl
+nll.json
+gsm8k.json
+reap_*.pt
+!data/reap_*.pt
 __pycache__/
 *.pyc
+*.pkl
