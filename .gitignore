@@ -1,0 +1,4 @@
+fork/
+logs/
+__pycache__/
+*.pyc
